@@ -1,0 +1,17 @@
+# Python / Django
+backend/agrovetvenv/
+__pycache__/
+*.pyc
+backend/db.sqlite3
+
+# Secrets
+.env
+backend/.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Editor and system files
+.vscode/
+Thumbs.db

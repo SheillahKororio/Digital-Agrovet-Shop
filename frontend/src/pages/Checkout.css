@@ -1,0 +1,9 @@
+.checkout-form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  margin-top: 5px;
+  border: 1px solid #c8d5c4;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}

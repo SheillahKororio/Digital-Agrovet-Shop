@@ -1,0 +1,59 @@
+.auth-box {
+  max-width: 420px;
+  margin: 24px auto 0;
+}
+
+.auth-box h1 {
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+.switch {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.switch button {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* My orders */
+.order-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+
+.order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.status {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  background: #fff4d6;
+  color: #8a6100;
+  text-transform: capitalize;
+}
+
+.status.confirmed { background: #dcedc8; color: #33691e; }
+.status.delivered { background: #c8e6c9; color: #1b5e20; }
+.status.cancelled { background: #fdecea; color: #b71c1c; }
+
+.header nav .linklike {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1rem;
+}
