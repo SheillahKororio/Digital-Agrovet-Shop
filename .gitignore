@@ -15,3 +15,5 @@ frontend/dist/
 # Editor and system files
 .vscode/
 Thumbs.db
+
+backend/staticfiles/
