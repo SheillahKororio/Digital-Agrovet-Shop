@@ -36,7 +36,8 @@ export default function Layout() {
           </Link>
 
           <nav>
-            <Link to="/">Shop</Link>
+            <Link to="/">Home</Link>
+            <Link to="/shop">Shop</Link>
 
             <div
               className="dropdown"

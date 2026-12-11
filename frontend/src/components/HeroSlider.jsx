@@ -26,7 +26,7 @@ export default function HeroSlider() {
     if (paused) return;
     const timer = setInterval(() => {
       setIndex((i) => (i + 1) % slides.length);
-    }, 4000);
+    }, 3000);
     return () => clearInterval(timer);
   }, [paused]);
 
